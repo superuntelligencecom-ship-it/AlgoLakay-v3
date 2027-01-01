@@ -1,0 +1,18 @@
+{
+  "name": "AlgoLakay — Algorithmique",
+  "short_name": "AlgoLakay",
+  "description": "Plateforme éducative d'algorithmique en français, créole haïtien et anglais avec cours structurés, exercices et environnement AlgoLab.",
+  "id": "./index.html",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F4F7FC",
+  "theme_color": "#101A33",
+  "lang": "fr",
+  "categories": ["education", "developer tools"],
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
